@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>28 NOVEMBER</sub>
+  <sub>29 NOVEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1983</sub>
+  <sub>01 · 1961</sub>
   <br><br>
-  <strong>Space Shuttle Columbia</strong>
+  <strong>Enos (chimpanzee)</strong>
   <br><br>
-  Space Shuttle Columbia is launched on STS-9, the first mission to carry the European Space Agency's Spacelab module.
+  Enos, a chimpanzee, is launched into space. The spacecraft orbits the Earth twice and splashes down off the coast of Puerto Rico.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Columbia"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1967</sub>
-  <br><br>
-  <strong>Pulsar</strong>
-  <br><br>
-  The first pulsar (PSR B1919+21, in the constellation of Vulpecula) is discovered by two astronomers Jocelyn Bell Burnell and Antony Hewish.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Pulsar"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Enos_(chimpanzee)"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 1991</sub>
+  <sub>02 · 1920</sub>
   <br><br>
-  <strong>South Ossetia</strong>
+  <strong>Revolutionary committee (Soviet)</strong>
   <br><br>
-  South Ossetia declares independence from Georgia.
+  The Armenian Revolutionary Committee declares Armenia to be a Soviet Socialist Republic, starting 71 years of Soviet rule in Armenia
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/South_Ossetia"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Revolutionary_committee_(Soviet)"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2025</sub>
+  <br><br>
+  <strong>Politics of Jordan</strong>
+  <br><br>
+  The Government of Jordan officially announces the launch of the Amra City development project during a site visit by the Prime Minister.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Politics_of_Jordan"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
