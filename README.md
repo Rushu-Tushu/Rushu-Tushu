@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>29 NOVEMBER</sub>
+  <sub>30 NOVEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1961</sub>
+  <sub>01 · 2000</sub>
   <br><br>
-  <strong>Enos (chimpanzee)</strong>
+  <strong>STS-97</strong>
   <br><br>
-  Enos, a chimpanzee, is launched into space. The spacecraft orbits the Earth twice and splashes down off the coast of Puerto Rico.
+  NASA launches STS-97, the 101st Space Shuttle mission.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Enos_(chimpanzee)"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1920</sub>
-  <br><br>
-  <strong>Revolutionary committee (Soviet)</strong>
-  <br><br>
-  The Armenian Revolutionary Committee declares Armenia to be a Soviet Socialist Republic, starting 71 years of Soviet rule in Armenia
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Revolutionary_committee_(Soviet)"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/STS-97"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2025</sub>
+  <sub>02 · 2022</sub>
   <br><br>
-  <strong>Politics of Jordan</strong>
+  <strong>ChatGPT</strong>
   <br><br>
-  The Government of Jordan officially announces the launch of the Amra City development project during a site visit by the Prime Minister.
+  The generative AI chatbot ChatGPT is launched by OpenAI.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Politics_of_Jordan"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/ChatGPT"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2021</sub>
+  <br><br>
+  <strong>Barbados</strong>
+  <br><br>
+  Barbados becomes a republic.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Barbados"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
