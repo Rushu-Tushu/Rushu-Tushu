@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>30 NOVEMBER</sub>
+  <sub>01 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2000</sub>
+  <sub>01 · 2020</sub>
   <br><br>
-  <strong>STS-97</strong>
+  <strong>Arecibo Telescope</strong>
   <br><br>
-  NASA launches STS-97, the 101st Space Shuttle mission.
+  The Arecibo Telescope collapses.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/STS-97"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2022</sub>
-  <br><br>
-  <strong>ChatGPT</strong>
-  <br><br>
-  The generative AI chatbot ChatGPT is launched by OpenAI.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/ChatGPT"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Arecibo_Telescope"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2021</sub>
+  <sub>02 · 1828</sub>
   <br><br>
-  <strong>Barbados</strong>
+  <strong>Juan Lavalle</strong>
   <br><br>
-  Barbados becomes a republic.
+  Argentine general Juan Lavalle makes a coup against governor Manuel Dorrego, beginning the Decembrist revolution.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Barbados"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Juan_Lavalle"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2019</sub>
+  <br><br>
+  <strong>Arsenal Women 11–1 Bristol City Women</strong>
+  <br><br>
+  Arsenal Women 11–1 Bristol City Women breaks the record for most goals scored in a FA Women's Super League match, with Vivianne Miedema involved in ten of the eleven Arsenal goals.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Arsenal_Women_11%E2%80%931_Bristol_City_Women"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
