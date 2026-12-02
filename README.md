@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>01 DECEMBER</sub>
+  <sub>02 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2020</sub>
+  <sub>01 · 1993</sub>
   <br><br>
-  <strong>Arecibo Telescope</strong>
+  <strong>Space Shuttle program</strong>
   <br><br>
-  The Arecibo Telescope collapses.
+  Space Shuttle program: STS-61: NASA launches the Space Shuttle Endeavour on a mission to repair the Hubble Space Telescope.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Arecibo_Telescope"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1828</sub>
-  <br><br>
-  <strong>Juan Lavalle</strong>
-  <br><br>
-  Argentine general Juan Lavalle makes a coup against governor Manuel Dorrego, beginning the Decembrist revolution.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Juan_Lavalle"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_program"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2019</sub>
+  <sub>02 · 1992</sub>
   <br><br>
-  <strong>Arsenal Women 11–1 Bristol City Women</strong>
+  <strong>Space Shuttle Discovery</strong>
   <br><br>
-  Arsenal Women 11–1 Bristol City Women breaks the record for most goals scored in a FA Women's Super League match, with Vivianne Miedema involved in ten of the eleven Arsenal goals.
+  Space Shuttle Discovery is launched on STS-53 for the United States Department of Defense.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Arsenal_Women_11%E2%80%931_Bristol_City_Women"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Discovery"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2020</sub>
+  <br><br>
+  <strong>Cannabis (drug)</strong>
+  <br><br>
+  Cannabis is removed from the list of most dangerous drugs of the international drug control treaty by the UN Commission on Narcotic Drugs.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Cannabis_(drug)"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
