@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>02 DECEMBER</sub>
+  <sub>04 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1993</sub>
+  <sub>01 · 1998</sub>
   <br><br>
-  <strong>Space Shuttle program</strong>
+  <strong>Unity (ISS module)</strong>
   <br><br>
-  Space Shuttle program: STS-61: NASA launches the Space Shuttle Endeavour on a mission to repair the Hubble Space Telescope.
+  The Unity Module, the second module of the International Space Station, is launched.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_program"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1992</sub>
-  <br><br>
-  <strong>Space Shuttle Discovery</strong>
-  <br><br>
-  Space Shuttle Discovery is launched on STS-53 for the United States Department of Defense.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Discovery"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Unity_(ISS_module)"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2020</sub>
+  <sub>02 · 1971</sub>
   <br><br>
-  <strong>Cannabis (drug)</strong>
+  <strong>Frank Zappa</strong>
   <br><br>
-  Cannabis is removed from the list of most dangerous drugs of the international drug control treaty by the UN Commission on Narcotic Drugs.
+  During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song Smoke on the Water.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Cannabis_(drug)"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Frank_Zappa"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2017</sub>
+  <br><br>
+  <strong>Thomas Fire</strong>
+  <br><br>
+  The Thomas Fire starts near Santa Paula in California. It eventually became the largest wildfire in modern California history to date after burning 1,140 square kilometers (440 sq mi) in Ventura and Santa Barbara Counties.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Thomas_Fire"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
