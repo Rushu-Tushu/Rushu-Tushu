@@ -27,33 +27,33 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>04 DECEMBER</sub>
+  <sub>05 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1998</sub>
+  <sub>01 · 2001</sub>
   <br><br>
-  <strong>Unity (ISS module)</strong>
+  <strong>Space Shuttle Endeavour</strong>
   <br><br>
-  The Unity Module, the second module of the International Space Station, is launched.
+  Space Shuttle Endeavour launches on STS-108, carrying the Expedition 4 crew to the International Space Station.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Unity_(ISS_module)"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Endeavour"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>02 · 1971</sub>
+  <sub>02 · 1848</sub>
   <br><br>
-  <strong>Frank Zappa</strong>
+  <strong>California gold rush</strong>
   <br><br>
-  During a concert by Frank Zappa and The Mothers of Invention at the Montreux Casino, an audience member fires a flare gun into the ceiling, causing a fire that destroys the venue. The incident served as the inspiration for Deep Purple's 1973 song Smoke on the Water.
+  California Gold Rush: In a message to the United States Congress, U.S. President James K. Polk confirms that large amounts of gold had been discovered in California.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Frank_Zappa"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/California_gold_rush"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
@@ -62,11 +62,11 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <sub>03 · 2017</sub>
   <br><br>
-  <strong>Thomas Fire</strong>
+  <strong>International Olympic Committee</strong>
   <br><br>
-  The Thomas Fire starts near Santa Paula in California. It eventually became the largest wildfire in modern California history to date after burning 1,140 square kilometers (440 sq mi) in Ventura and Santa Barbara Counties.
+  The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Thomas_Fire"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/International_Olympic_Committee"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
