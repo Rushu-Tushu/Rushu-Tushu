@@ -27,33 +27,33 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>05 DECEMBER</sub>
+  <sub>06 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2001</sub>
+  <sub>01 · 2006</sub>
   <br><br>
-  <strong>Space Shuttle Endeavour</strong>
+  <strong>NASA</strong>
   <br><br>
-  Space Shuttle Endeavour launches on STS-108, carrying the Expedition 4 crew to the International Space Station.
+  NASA reveals photographs taken by Mars Global Surveyor suggesting the presence of liquid water on Mars.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Endeavour"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>02 · 1848</sub>
+  <sub>02 · 1967</sub>
   <br><br>
-  <strong>California gold rush</strong>
+  <strong>Adrian Kantrowitz</strong>
   <br><br>
-  California Gold Rush: In a message to the United States Congress, U.S. President James K. Polk confirms that large amounts of gold had been discovered in California.
+  Adrian Kantrowitz performs the first human heart transplant in the United States.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/California_gold_rush"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Adrian_Kantrowitz"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
@@ -62,11 +62,11 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <sub>03 · 2017</sub>
   <br><br>
-  <strong>International Olympic Committee</strong>
+  <strong>Donald Trump</strong>
   <br><br>
-  The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics.
+  Donald Trump's administration officially announces the recognition of Jerusalem as the capital of Israel.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/International_Olympic_Committee"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Donald_Trump"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
