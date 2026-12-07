@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>06 DECEMBER</sub>
+  <sub>07 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2006</sub>
+  <sub>01 · 1995</sub>
   <br><br>
-  <strong>NASA</strong>
+  <strong>Galileo (spacecraft)</strong>
   <br><br>
-  NASA reveals photographs taken by Mars Global Surveyor suggesting the presence of liquid water on Mars.
+  The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1967</sub>
-  <br><br>
-  <strong>Adrian Kantrowitz</strong>
-  <br><br>
-  Adrian Kantrowitz performs the first human heart transplant in the United States.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Adrian_Kantrowitz"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Galileo_(spacecraft)"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2017</sub>
+  <sub>02 · 2025</sub>
   <br><br>
-  <strong>Donald Trump</strong>
+  <strong>Lando Norris</strong>
   <br><br>
-  Donald Trump's administration officially announces the recognition of Jerusalem as the capital of Israel.
+  British racing driver Lando Norris wins the Formula One World Drivers' Championship in 2025 with McLaren.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Donald_Trump"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Lando_Norris"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2015</sub>
+  <br><br>
+  <strong>JAXA</strong>
+  <br><br>
+  The JAXA probe Akatsuki successfully enters orbit around Venus five years after the first attempt.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/JAXA"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
