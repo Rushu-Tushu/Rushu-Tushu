@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>07 DECEMBER</sub>
+  <sub>08 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1995</sub>
+  <sub>01 · 2010</sub>
   <br><br>
-  <strong>Galileo (spacecraft)</strong>
+  <strong>SpaceX COTS Demo Flight 1</strong>
   <br><br>
-  The Galileo spacecraft arrives at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.
+  With the second launch of the Falcon 9, and the first launch of the Dragon, SpaceX becomes the first private company to successfully launch, orbit and recover a spacecraft.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Galileo_(spacecraft)"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2025</sub>
-  <br><br>
-  <strong>Lando Norris</strong>
-  <br><br>
-  British racing driver Lando Norris wins the Formula One World Drivers' Championship in 2025 with McLaren.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Lando_Norris"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2015</sub>
+  <sub>02 · 1953</sub>
   <br><br>
-  <strong>JAXA</strong>
+  <strong>Dwight D. Eisenhower</strong>
   <br><br>
-  The JAXA probe Akatsuki successfully enters orbit around Venus five years after the first attempt.
+  U.S. President Dwight D. Eisenhower delivers his "Atoms for Peace" speech, which leads to an American program to supply equipment and information on nuclear power to schools, hospitals, and research institutions around the world.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/JAXA"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Dwight_D._Eisenhower"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2025</sub>
+  <br><br>
+  <strong>Singapore</strong>
+  <br><br>
+  Singapore, under the government's approval, published its now-declassified Albatross file, comprising information relating to the Proclamation of Singapore dating back six decades ago.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Singapore"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
