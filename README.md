@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>08 DECEMBER</sub>
+  <sub>09 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2010</sub>
+  <sub>01 · 1968</sub>
   <br><br>
-  <strong>SpaceX COTS Demo Flight 1</strong>
+  <strong>Douglas Engelbart</strong>
   <br><br>
-  With the second launch of the Falcon 9, and the first launch of the Dragon, SpaceX becomes the first private company to successfully launch, orbit and recover a spacecraft.
+  Douglas Engelbart gave what became known as "The Mother of All Demos", publicly debuting the computer mouse, hypertext, and the bit-mapped graphical user interface using the oN-Line System (NLS).
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1953</sub>
-  <br><br>
-  <strong>Dwight D. Eisenhower</strong>
-  <br><br>
-  U.S. President Dwight D. Eisenhower delivers his "Atoms for Peace" speech, which leads to an American program to supply equipment and information on nuclear power to schools, hospitals, and research institutions around the world.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Dwight_D._Eisenhower"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Douglas_Engelbart"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2025</sub>
+  <sub>02 · 2006</sub>
   <br><br>
-  <strong>Singapore</strong>
+  <strong>Space Shuttle program</strong>
   <br><br>
-  Singapore, under the government's approval, published its now-declassified Albatross file, comprising information relating to the Proclamation of Singapore dating back six decades ago.
+  Space Shuttle program: Space Shuttle Discovery is launched on STS-116 carrying the P5 truss segment of the International Space Station.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Singapore"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_program"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 1835</sub>
+  <br><br>
+  <strong>Texas Revolution</strong>
+  <br><br>
+  Texas Revolution: The Texian Army captures San Antonio following the Siege of Béxar.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Texas_Revolution"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
