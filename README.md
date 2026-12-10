@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>09 DECEMBER</sub>
+  <sub>10 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1968</sub>
+  <sub>01 · 2015</sub>
   <br><br>
-  <strong>Douglas Engelbart</strong>
+  <strong>Rojava Revolution</strong>
   <br><br>
-  Douglas Engelbart gave what became known as "The Mother of All Demos", publicly debuting the computer mouse, hypertext, and the bit-mapped graphical user interface using the oN-Line System (NLS).
+  Rojava conflict: The Syrian Democratic Council is established in Dêrik, forming the political wing of the Syrian Democratic Forces in northeast Syria.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Douglas_Engelbart"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2006</sub>
-  <br><br>
-  <strong>Space Shuttle program</strong>
-  <br><br>
-  Space Shuttle program: Space Shuttle Discovery is launched on STS-116 carrying the P5 truss segment of the International Space Station.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_program"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Rojava_Revolution"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 1835</sub>
+  <sub>02 · 1948</sub>
   <br><br>
-  <strong>Texas Revolution</strong>
+  <strong>United Nations Commission on Human Rights</strong>
   <br><br>
-  Texas Revolution: The Texian Army captures San Antonio following the Siege of Béxar.
+  The Human Rights Convention is signed by the United Nations.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Texas_Revolution"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/United_Nations_Commission_on_Human_Rights"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 1989</sub>
+  <br><br>
+  <strong>Mongolian Revolution of 1990</strong>
+  <br><br>
+  Mongolian Revolution: At the country's first open pro-democracy public demonstration, Tsakhiagiin Elbegdorj announces the establishment of the Mongolian Democratic Union.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1990"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
