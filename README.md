@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>10 DECEMBER</sub>
+  <sub>11 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2015</sub>
+  <sub>01 · 1972</sub>
   <br><br>
-  <strong>Rojava Revolution</strong>
+  <strong>Apollo 17</strong>
   <br><br>
-  Rojava conflict: The Syrian Democratic Council is established in Dêrik, forming the political wing of the Syrian Democratic Forces in northeast Syria.
+  Apollo 17 becomes the sixth and final Apollo mission to land on the Moon.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Rojava_Revolution"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1948</sub>
-  <br><br>
-  <strong>United Nations Commission on Human Rights</strong>
-  <br><br>
-  The Human Rights Convention is signed by the United Nations.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/United_Nations_Commission_on_Human_Rights"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Apollo_17"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 1989</sub>
+  <sub>02 · 2020</sub>
   <br><br>
-  <strong>Mongolian Revolution of 1990</strong>
+  <strong>Food and Drug Administration</strong>
   <br><br>
-  Mongolian Revolution: At the country's first open pro-democracy public demonstration, Tsakhiagiin Elbegdorj announces the establishment of the Mongolian Democratic Union.
+  The Food and Drug Administration issues an emergency use authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1990"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Food_and_Drug_Administration"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2019</sub>
+  <br><br>
+  <strong>2019 Bougainvillean independence referendum</strong>
+  <br><br>
+  The results of the 2019 Bougainvillean independence referendum are announced. The results are overwhelmingly one-sided. Over 98% of voters vote for Bougainville's independence.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
