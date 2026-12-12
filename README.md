@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>11 DECEMBER</sub>
+  <sub>12 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1972</sub>
+  <sub>01 · 2012</sub>
   <br><br>
-  <strong>Apollo 17</strong>
+  <strong>North Korea</strong>
   <br><br>
-  Apollo 17 becomes the sixth and final Apollo mission to land on the Moon.
+  North Korea successfully launches its first satellite, Kwangmyŏngsŏng-3 Unit 2.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Apollo_17"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2020</sub>
-  <br><br>
-  <strong>Food and Drug Administration</strong>
-  <br><br>
-  The Food and Drug Administration issues an emergency use authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Food_and_Drug_Administration"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/North_Korea"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2019</sub>
+  <sub>02 · 2024</sub>
   <br><br>
-  <strong>2019 Bougainvillean independence referendum</strong>
+  <strong>Grandmaster (chess)</strong>
   <br><br>
-  The results of the 2019 Bougainvillean independence referendum are announced. The results are overwhelmingly one-sided. Over 98% of voters vote for Bougainville's independence.
+  Indian Grandmaster Gukesh Dommaraju became the undisputed World Chess Champion in a tournament held in Singapore, making him the 18th and the youngest champion in chess history.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Grandmaster_(chess)"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2021</sub>
+  <br><br>
+  <strong>Formula One</strong>
+  <br><br>
+  Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix, beating seven-time World Champion Lewis Hamilton to become the first Formula One World Champion to come from the Netherlands.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Formula_One"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
