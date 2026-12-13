@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>12 DECEMBER</sub>
+  <sub>13 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2012</sub>
+  <sub>01 · 1901</sub>
   <br><br>
-  <strong>North Korea</strong>
+  <strong>Epoch</strong>
   <br><br>
-  North Korea successfully launches its first satellite, Kwangmyŏngsŏng-3 Unit 2.
+  2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflown to and display; the year 2038 problem.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/North_Korea"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2024</sub>
-  <br><br>
-  <strong>Grandmaster (chess)</strong>
-  <br><br>
-  Indian Grandmaster Gukesh Dommaraju became the undisputed World Chess Champion in a tournament held in Singapore, making him the 18th and the youngest champion in chess history.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Grandmaster_(chess)"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Epoch"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2021</sub>
+  <sub>02 · 1962</sub>
   <br><br>
-  <strong>Formula One</strong>
+  <strong>NASA</strong>
   <br><br>
-  Dutch Formula One racing driver Max Verstappen wins the controversial 2021 Abu Dhabi Grand Prix, beating seven-time World Champion Lewis Hamilton to become the first Formula One World Champion to come from the Netherlands.
+  NASA launches Relay 1, the first active repeater communications satellite in orbit.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Formula_One"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2007</sub>
+  <br><br>
+  <strong>Treaty of Lisbon</strong>
+  <br><br>
+  The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Treaty_of_Lisbon"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
