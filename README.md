@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>13 DECEMBER</sub>
+  <sub>14 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1901</sub>
+  <sub>01 · 1972</sub>
   <br><br>
-  <strong>Epoch</strong>
+  <strong>Apollo program</strong>
   <br><br>
-  2-31 seconds before the epoch: The date at which all fixed-width 32-bit date processors will have overflown to and display; the year 2038 problem.
+  Apollo program: Eugene Cernan is the most recent person to walk on the Moon, after he and Harrison Schmitt complete the third and final extravehicular activity (EVA) of the Apollo 17 mission.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Epoch"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1962</sub>
-  <br><br>
-  <strong>NASA</strong>
-  <br><br>
-  NASA launches Relay 1, the first active repeater communications satellite in orbit.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2007</sub>
+  <sub>02 · 1900</sub>
   <br><br>
-  <strong>Treaty of Lisbon</strong>
+  <strong>Quantum mechanics</strong>
   <br><br>
-  The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009.
+  Quantum mechanics: Max Planck presents a theoretical derivation of his black-body radiation law (quantum theory) at the Physic Society in Berlin.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Treaty_of_Lisbon"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Quantum_mechanics"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2020</sub>
+  <br><br>
+  <strong>Solar eclipse of December 14, 2020</strong>
+  <br><br>
+  A total solar eclipse is visible from parts of the South Pacific Ocean, southern South America, and the South Atlantic Ocean.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Solar_eclipse_of_December_14%2C_2020"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
