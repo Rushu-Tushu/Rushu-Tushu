@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>14 DECEMBER</sub>
+  <sub>15 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1972</sub>
+  <sub>01 · 1970</sub>
   <br><br>
-  <strong>Apollo program</strong>
+  <strong>Venera 7</strong>
   <br><br>
-  Apollo program: Eugene Cernan is the most recent person to walk on the Moon, after he and Harrison Schmitt complete the third and final extravehicular activity (EVA) of the Apollo 17 mission.
+  Soviet spacecraft Venera 7 successfully lands on Venus. It is the first successful soft landing on another planet.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1900</sub>
-  <br><br>
-  <strong>Quantum mechanics</strong>
-  <br><br>
-  Quantum mechanics: Max Planck presents a theoretical derivation of his black-body radiation law (quantum theory) at the Physic Society in Berlin.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Quantum_mechanics"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Venera_7"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2020</sub>
+  <sub>02 · 2000</sub>
   <br><br>
-  <strong>Solar eclipse of December 14, 2020</strong>
+  <strong>Chernobyl Nuclear Power Plant</strong>
   <br><br>
-  A total solar eclipse is visible from parts of the South Pacific Ocean, southern South America, and the South Atlantic Ocean.
+  The third reactor at the Chernobyl Nuclear Power Plant is shut down.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Solar_eclipse_of_December_14%2C_2020"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Chernobyl_Nuclear_Power_Plant"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2005</sub>
+  <br><br>
+  <strong>Lockheed Martin F-22 Raptor</strong>
+  <br><br>
+  Introduction of the Lockheed Martin F-22 Raptor into USAF active service.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
