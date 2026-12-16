@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>15 DECEMBER</sub>
+  <sub>16 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1970</sub>
+  <sub>01 · 1989</sub>
   <br><br>
-  <strong>Venera 7</strong>
+  <strong>Romanian revolution</strong>
   <br><br>
-  Soviet spacecraft Venera 7 successfully lands on Venus. It is the first successful soft landing on another planet.
+  Romanian Revolution: Protests break out in Timișoara, Romania, in response to an attempt by the government to evict dissident Hungarian pastor László Tőkés.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Venera_7"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2000</sub>
-  <br><br>
-  <strong>Chernobyl Nuclear Power Plant</strong>
-  <br><br>
-  The third reactor at the Chernobyl Nuclear Power Plant is shut down.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Chernobyl_Nuclear_Power_Plant"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Romanian_revolution"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2005</sub>
+  <sub>02 · 1773</sub>
   <br><br>
-  <strong>Lockheed Martin F-22 Raptor</strong>
+  <strong>American Revolution</strong>
   <br><br>
-  Introduction of the Lockheed Martin F-22 Raptor into USAF active service.
+  American Revolution: Boston Tea Party: Members of the Sons of Liberty disguised as Mohawk Indians dump hundreds of crates of tea into Boston harbor as a protest against the Tea Act.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/American_Revolution"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 1997</sub>
+  <br><br>
+  <strong>Dennō Senshi Porygon</strong>
+  <br><br>
+  Dennō Senshi Porygon: Over 600 kids in Japan suffer photosensitive epileptic seizures after watching an episode of the Pokémon anime.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
