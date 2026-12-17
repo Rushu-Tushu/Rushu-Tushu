@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>16 DECEMBER</sub>
+  <sub>17 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1989</sub>
+  <sub>01 · 1948</sub>
   <br><br>
-  <strong>Romanian revolution</strong>
+  <strong>Finnish Security and Intelligence Service</strong>
   <br><br>
-  Romanian Revolution: Protests break out in Timișoara, Romania, in response to an attempt by the government to evict dissident Hungarian pastor László Tőkés.
+  The Finnish Security Police is established to remove communist leadership from its predecessor, the State Police.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Romanian_revolution"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1773</sub>
-  <br><br>
-  <strong>American Revolution</strong>
-  <br><br>
-  American Revolution: Boston Tea Party: Members of the Sons of Liberty disguised as Mohawk Indians dump hundreds of crates of tea into Boston harbor as a protest against the Tea Act.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/American_Revolution"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Finnish_Security_and_Intelligence_Service"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 1997</sub>
+  <sub>02 · 1957</sub>
   <br><br>
-  <strong>Dennō Senshi Porygon</strong>
+  <strong>SM-65 Atlas</strong>
   <br><br>
-  Dennō Senshi Porygon: Over 600 kids in Japan suffer photosensitive epileptic seizures after watching an episode of the Pokémon anime.
+  The United States successfully launches the first Atlas intercontinental ballistic missile at Cape Canaveral, Florida.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/SM-65_Atlas"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2010</sub>
+  <br><br>
+  <strong>Mohamed Bouazizi</strong>
+  <br><br>
+  Mohamed Bouazizi sets himself on fire. This act became the catalyst for the Tunisian Revolution and the wider Arab Spring.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Mohamed_Bouazizi"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
