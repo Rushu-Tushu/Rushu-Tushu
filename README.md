@@ -27,7 +27,7 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>18 DECEMBER</sub>
+  <sub>19 DECEMBER</sub>
 </p>
 
 <br>
@@ -36,37 +36,37 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <sub>01 · 1999</sub>
   <br><br>
-  <strong>NASA</strong>
+  <strong>Space Shuttle Discovery</strong>
   <br><br>
-  NASA launches into orbit the Terra platform carrying five Earth Observation instruments, including ASTER, CERES, MISR, MODIS and MOPITT.
+  Space Shuttle Discovery is launched on STS-103, the third Hubble Space Telescope servicing mission.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Discovery"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>02 · 1966</sub>
+  <sub>02 · 1927</sub>
   <br><br>
-  <strong>Saturn</strong>
+  <strong>Ram Prasad Bismil</strong>
   <br><br>
-  Saturn's moon Epimetheus is discovered by astronomer Richard Walker.
+  Three Indian revolutionaries, Ram Prasad Bismil, Roshan Singh and Ashfaqulla Khan, are executed by the British Raj for participation in the Kakori conspiracy.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Saturn"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Ram_Prasad_Bismil"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2022</sub>
+  <sub>03 · 2013</sub>
   <br><br>
-  <strong>Argentina national football team</strong>
+  <strong>Gaia (spacecraft)</strong>
   <br><br>
-  Argentina win the FIFA World Cup final, defeating title holders France 4–2 on penalties following a 3–3 draw after extra time.
+  Spacecraft Gaia is launched by the European Space Agency.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Argentina_national_football_team"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Gaia_(spacecraft)"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
