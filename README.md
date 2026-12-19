@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>19 DECEMBER</sub>
+  <sub>20 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1999</sub>
+  <sub>01 · 1951</sub>
   <br><br>
-  <strong>Space Shuttle Discovery</strong>
+  <strong>Experimental Breeder Reactor I</strong>
   <br><br>
-  Space Shuttle Discovery is launched on STS-103, the third Hubble Space Telescope servicing mission.
+  The EBR-1 in Arco, Idaho becomes the first nuclear power plant to generate electricity. The electricity powered four light bulbs.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Space_Shuttle_Discovery"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1927</sub>
-  <br><br>
-  <strong>Ram Prasad Bismil</strong>
-  <br><br>
-  Three Indian revolutionaries, Ram Prasad Bismil, Roshan Singh and Ashfaqulla Khan, are executed by the British Raj for participation in the Kakori conspiracy.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Ram_Prasad_Bismil"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2013</sub>
+  <sub>02 · 2019</sub>
   <br><br>
-  <strong>Gaia (spacecraft)</strong>
+  <strong>United States Space Force</strong>
   <br><br>
-  Spacecraft Gaia is launched by the European Space Agency.
+  The United States Space Force becomes the first new branch of the United States Armed Forces since 1947.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Gaia_(spacecraft)"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/United_States_Space_Force"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2007</sub>
+  <br><br>
+  <strong>Elizabeth II</strong>
+  <br><br>
+  Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Elizabeth_II"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
