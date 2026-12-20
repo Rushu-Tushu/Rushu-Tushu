@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>20 DECEMBER</sub>
+  <sub>21 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1951</sub>
+  <sub>01 · 2022</sub>
   <br><br>
-  <strong>Experimental Breeder Reactor I</strong>
+  <strong>Vega C</strong>
   <br><br>
-  The EBR-1 in Arco, Idaho becomes the first nuclear power plant to generate electricity. The electricity powered four light bulbs.
+  A Vega C rocket carrying two Pléiades Neo satellites fails after liftoff.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2019</sub>
-  <br><br>
-  <strong>United States Space Force</strong>
-  <br><br>
-  The United States Space Force becomes the first new branch of the United States Armed Forces since 1947.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/United_States_Space_Force"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Vega_C"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2007</sub>
+  <sub>02 · 1967</sub>
   <br><br>
-  <strong>Elizabeth II</strong>
+  <strong>Louis Washkansky</strong>
   <br><br>
-  Elizabeth II becomes the oldest monarch in the history of the United Kingdom, surpassing Queen Victoria, who lived for 81 years and 243 days.
+  Louis Washkansky, the first man to undergo a human-to-human heart transplant, dies in Cape Town, South Africa, having lived for 18 days after the transplant.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Elizabeth_II"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Louis_Washkansky"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2020</sub>
+  <br><br>
+  <strong>Great conjunction</strong>
+  <br><br>
+  A great conjunction of Jupiter and Saturn occurs, with the two planets separated in the sky by 0.1 degrees. This is the closest conjunction between the two planets since 1623.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Great_conjunction"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
