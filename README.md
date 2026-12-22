@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>21 DECEMBER</sub>
+  <sub>22 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2022</sub>
+  <sub>01 · 1968</sub>
   <br><br>
-  <strong>Vega C</strong>
+  <strong>Cultural Revolution</strong>
   <br><br>
-  A Vega C rocket carrying two Pléiades Neo satellites fails after liftoff.
+  Cultural Revolution: People's Daily posted the instructions of Mao Zedong that "The intellectual youth must go to the country, and will be educated from living in rural poverty."
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Vega_C"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1967</sub>
-  <br><br>
-  <strong>Louis Washkansky</strong>
-  <br><br>
-  Louis Washkansky, the first man to undergo a human-to-human heart transplant, dies in Cape Town, South Africa, having lived for 18 days after the transplant.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Louis_Washkansky"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Cultural_Revolution"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2020</sub>
+  <sub>02 · 1990</sub>
   <br><br>
-  <strong>Great conjunction</strong>
+  <strong>Marshall Islands</strong>
   <br><br>
-  A great conjunction of Jupiter and Saturn occurs, with the two planets separated in the sky by 0.1 degrees. This is the closest conjunction between the two planets since 1623.
+  Final independence of Marshall Islands and Federated States of Micronesia after termination of trusteeship.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Great_conjunction"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Marshall_Islands"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2016</sub>
+  <br><br>
+  <strong>RVSV-ZEBOV vaccine</strong>
+  <br><br>
+  A study finds the VSV-EBOV vaccine against the Ebola virus between 70 and 100% effective, making it the first proven vaccine against the disease.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/RVSV-ZEBOV_vaccine"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
