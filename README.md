@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>22 DECEMBER</sub>
+  <sub>23 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1968</sub>
+  <sub>01 · 1947</sub>
   <br><br>
-  <strong>Cultural Revolution</strong>
+  <strong>Transistor</strong>
   <br><br>
-  Cultural Revolution: People's Daily posted the instructions of Mao Zedong that "The intellectual youth must go to the country, and will be educated from living in rural poverty."
+  The transistor is first demonstrated at Bell Laboratories.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Cultural_Revolution"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1990</sub>
-  <br><br>
-  <strong>Marshall Islands</strong>
-  <br><br>
-  Final independence of Marshall Islands and Federated States of Micronesia after termination of trusteeship.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Marshall_Islands"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Transistor"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2016</sub>
+  <sub>02 · 1954</sub>
   <br><br>
-  <strong>RVSV-ZEBOV vaccine</strong>
+  <strong>Kidney transplantation</strong>
   <br><br>
-  A study finds the VSV-EBOV vaccine against the Ebola virus between 70 and 100% effective, making it the first proven vaccine against the disease.
+  First successful kidney transplant is performed by J. Hartwell Harrison and Joseph Murray.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/RVSV-ZEBOV_vaccine"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Kidney_transplantation"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2008</sub>
+  <br><br>
+  <strong>2008 Guinean coup d'état</strong>
+  <br><br>
+  A coup d'état occurs in Guinea hours after the death of President Lansana Conté.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/2008_Guinean_coup_d'%C3%A9tat"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
