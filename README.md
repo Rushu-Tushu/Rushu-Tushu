@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>23 DECEMBER</sub>
+  <sub>24 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1947</sub>
+  <sub>01 · 1968</sub>
   <br><br>
-  <strong>Transistor</strong>
+  <strong>Apollo program</strong>
   <br><br>
-  The transistor is first demonstrated at Bell Laboratories.
+  Apollo program: The crew of Apollo 8 enters into orbit around the Moon, becoming the first humans to do so. They performed ten lunar orbits, took the Earthrise photograph, broadcast live TV pictures, and read the first ten verses of Genesis.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Transistor"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1954</sub>
-  <br><br>
-  <strong>Kidney transplantation</strong>
-  <br><br>
-  First successful kidney transplant is performed by J. Hartwell Harrison and Joseph Murray.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Kidney_transplantation"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2008</sub>
+  <sub>02 · 1777</sub>
   <br><br>
-  <strong>2008 Guinean coup d'état</strong>
+  <strong>Kiritimati</strong>
   <br><br>
-  A coup d'état occurs in Guinea hours after the death of President Lansana Conté.
+  Kiritimati, also called Christmas Island, is discovered by James Cook.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/2008_Guinean_coup_d'%C3%A9tat"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Kiritimati"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 1979</sub>
+  <br><br>
+  <strong>Ariane 1</strong>
+  <br><br>
+  The first Ariane 1 rocket is launched from ELA-1 at the Guiana Space Centre.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Ariane_1"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
