@@ -27,7 +27,7 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>24 DECEMBER</sub>
+  <sub>25 DECEMBER</sub>
 </p>
 
 <br>
@@ -38,7 +38,7 @@ I mainly work around development and backend systems, while constantly picking u
   <br><br>
   <strong>Apollo program</strong>
   <br><br>
-  Apollo program: The crew of Apollo 8 enters into orbit around the Moon, becoming the first humans to do so. They performed ten lunar orbits, took the Earthrise photograph, broadcast live TV pictures, and read the first ten verses of Genesis.
+  Apollo program: Apollo 8 performs the first successful Trans-Earth injection (TEI) maneuver, sending the crew and spacecraft on a trajectory back to Earth from Lunar orbit.
   <br><br>
   <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
 </p>
@@ -47,26 +47,26 @@ I mainly work around development and backend systems, while constantly picking u
 <br>
 
 <p align="center">
-  <sub>02 · 1777</sub>
+  <sub>02 · 1989</sub>
   <br><br>
-  <strong>Kiritimati</strong>
+  <strong>Romanian revolution</strong>
   <br><br>
-  Kiritimati, also called Christmas Island, is discovered by James Cook.
+  Romanian Revolution: Deposed President of Romania Nicolae Ceaușescu and his wife, Elena, are condemned to death and executed after a summary trial.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Kiritimati"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Romanian_revolution"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 1979</sub>
+  <sub>03 · 2021</sub>
   <br><br>
-  <strong>Ariane 1</strong>
+  <strong>James Webb Space Telescope</strong>
   <br><br>
-  The first Ariane 1 rocket is launched from ELA-1 at the Guiana Space Centre.
+  The James Webb Space Telescope is launched.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Ariane_1"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
