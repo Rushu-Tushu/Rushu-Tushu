@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>25 DECEMBER</sub>
+  <sub>26 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1968</sub>
+  <sub>01 · 1994</sub>
   <br><br>
-  <strong>Apollo program</strong>
+  <strong>Armed Islamic Group of Algeria</strong>
   <br><br>
-  Apollo program: Apollo 8 performs the first successful Trans-Earth injection (TEI) maneuver, sending the crew and spacecraft on a trajectory back to Earth from Lunar orbit.
+  Four Armed Islamic Group hijackers seize control of Air France Flight 8969. When the plane lands at Marseille, a French Gendarmerie assault team boards the aircraft and kills the hijackers.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1989</sub>
-  <br><br>
-  <strong>Romanian revolution</strong>
-  <br><br>
-  Romanian Revolution: Deposed President of Romania Nicolae Ceaușescu and his wife, Elena, are condemned to death and executed after a summary trial.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Romanian_revolution"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Armed_Islamic_Group_of_Algeria"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2021</sub>
+  <sub>02 · 2004</sub>
   <br><br>
-  <strong>James Webb Space Telescope</strong>
+  <strong>Orange Revolution</strong>
   <br><br>
-  The James Webb Space Telescope is launched.
+  Orange Revolution: The final run-off election in Ukraine is held under heavy international scrutiny.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Orange_Revolution"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2025</sub>
+  <br><br>
+  <strong>Israel</strong>
+  <br><br>
+  Israel recognises Somaliland as an independent state, becoming the first country to do so.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Israel"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
