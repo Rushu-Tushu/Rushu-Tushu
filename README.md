@@ -27,33 +27,33 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>26 DECEMBER</sub>
+  <sub>27 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1994</sub>
+  <sub>01 · 1968</sub>
   <br><br>
-  <strong>Armed Islamic Group of Algeria</strong>
+  <strong>Apollo program</strong>
   <br><br>
-  Four Armed Islamic Group hijackers seize control of Air France Flight 8969. When the plane lands at Marseille, a French Gendarmerie assault team boards the aircraft and kills the hijackers.
+  Apollo program: Apollo 8 splashes down in the Pacific Ocean, ending the first orbital crewed mission to the Moon.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Armed_Islamic_Group_of_Algeria"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>02 · 2004</sub>
+  <sub>02 · 1966</sub>
   <br><br>
-  <strong>Orange Revolution</strong>
+  <strong>Cave of Swallows</strong>
   <br><br>
-  Orange Revolution: The final run-off election in Ukraine is held under heavy international scrutiny.
+  The Cave of Swallows, the largest known cave shaft in the world, is discovered in Aquismón, San Luis Potosí, Mexico.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Orange_Revolution"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Cave_of_Swallows"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
@@ -62,11 +62,11 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <sub>03 · 2025</sub>
   <br><br>
-  <strong>Israel</strong>
+  <strong>2025 Gelsenkirchen heist</strong>
   <br><br>
-  Israel recognises Somaliland as an independent state, becoming the first country to do so.
+  An estimated €30 million were stolen from a Sparkasse bank in Gelsenkirchen, Germany.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Israel"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/2025_Gelsenkirchen_heist"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
