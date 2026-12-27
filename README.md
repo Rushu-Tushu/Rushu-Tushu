@@ -27,33 +27,33 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>27 DECEMBER</sub>
+  <sub>28 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1968</sub>
+  <sub>01 · 2014</sub>
   <br><br>
-  <strong>Apollo program</strong>
+  <strong>MS Norman Atlantic</strong>
   <br><br>
-  Apollo program: Apollo 8 splashes down in the Pacific Ocean, ending the first orbital crewed mission to the Moon.
+  Nine people die and another 19 are reported missing, when the MS Norman Atlantic catches fire in the Strait of Otranto, in the Adriatic Sea, in Italian waters.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Apollo_program"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/MS_Norman_Atlantic"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>02 · 1966</sub>
+  <sub>02 · 1895</sub>
   <br><br>
-  <strong>Cave of Swallows</strong>
+  <strong>Wilhelm Röntgen</strong>
   <br><br>
-  The Cave of Swallows, the largest known cave shaft in the world, is discovered in Aquismón, San Luis Potosí, Mexico.
+  Wilhelm Röntgen publishes a paper detailing his discovery of a new type of radiation, which later will be known as x-rays.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Cave_of_Swallows"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
@@ -62,11 +62,11 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <sub>03 · 2025</sub>
   <br><br>
-  <strong>2025 Gelsenkirchen heist</strong>
+  <strong>2025–2026 Iranian protests</strong>
   <br><br>
-  An estimated €30 million were stolen from a Sparkasse bank in Gelsenkirchen, Germany.
+  Unrest in the form of mass protests erupt across Iran, the largest uprising in the country since the Iranian Revolution.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/2025_Gelsenkirchen_heist"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
