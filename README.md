@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>29 DECEMBER</sub>
+  <sub>30 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1989</sub>
+  <sub>01 · 1954</sub>
   <br><br>
-  <strong>Václav Havel</strong>
+  <strong>National Bureau of Investigation (Finland)</strong>
   <br><br>
-  Czech writer, philosopher and dissident Václav Havel is elected the first post-communist President of Czechoslovakia.
+  The Finnish National Bureau of Investigation is established to consolidate criminal investigation and intelligence into a single agency.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/V%C3%A1clav_Havel"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2013</sub>
-  <br><br>
-  <strong>Formula One</strong>
-  <br><br>
-  Seven-time Formula One champion Michael Schumacher suffers a massive head injury while skiing in the French Alps.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Formula_One"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2006</sub>
+  <sub>02 · 1902</sub>
   <br><br>
-  <strong>Anglo-American loan</strong>
+  <strong>Discovery Expedition</strong>
   <br><br>
-  The UK settles its Anglo-American loan, post-WWII loan debt.
+  The Discovery Expedition under Robert Falcon Scott attains a Farthest South at 82°17′S in Antarctica.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Anglo-American_loan"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Discovery_Expedition"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2009</sub>
+  <br><br>
+  <strong>Lanzhou–Zhengzhou–Changsha pipeline</strong>
+  <br><br>
+  A segment of the Lanzhou–Zhengzhou–Changsha pipeline ruptures in Shaanxi, China, and approximately 150,000 L (40,000 US gal) of diesel oil flows down the Wei River before finally reaching the Yellow River.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
