@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>28 DECEMBER</sub>
+  <sub>29 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 2014</sub>
+  <sub>01 · 1989</sub>
   <br><br>
-  <strong>MS Norman Atlantic</strong>
+  <strong>Václav Havel</strong>
   <br><br>
-  Nine people die and another 19 are reported missing, when the MS Norman Atlantic catches fire in the Strait of Otranto, in the Adriatic Sea, in Italian waters.
+  Czech writer, philosopher and dissident Václav Havel is elected the first post-communist President of Czechoslovakia.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/MS_Norman_Atlantic"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1895</sub>
-  <br><br>
-  <strong>Wilhelm Röntgen</strong>
-  <br><br>
-  Wilhelm Röntgen publishes a paper detailing his discovery of a new type of radiation, which later will be known as x-rays.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/V%C3%A1clav_Havel"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2025</sub>
+  <sub>02 · 2013</sub>
   <br><br>
-  <strong>2025–2026 Iranian protests</strong>
+  <strong>Formula One</strong>
   <br><br>
-  Unrest in the form of mass protests erupt across Iran, the largest uprising in the country since the Iranian Revolution.
+  Seven-time Formula One champion Michael Schumacher suffers a massive head injury while skiing in the French Alps.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Formula_One"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2006</sub>
+  <br><br>
+  <strong>Anglo-American loan</strong>
+  <br><br>
+  The UK settles its Anglo-American loan, post-WWII loan debt.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Anglo-American_loan"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
