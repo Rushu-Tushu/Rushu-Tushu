@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>31 DECEMBER</sub>
+  <sub>01 JANUARY</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1956</sub>
+  <sub>01 · 1983</sub>
   <br><br>
-  <strong>TVR (TV network)</strong>
+  <strong>ARPANET</strong>
   <br><br>
-  The Romanian Television network begins its first broadcast in Bucharest.
+  The ARPANET officially changes to using TCP/IP, the Internet Protocol, effectively creating the Internet.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/TVR_(TV_network)"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 2011</sub>
-  <br><br>
-  <strong>NASA</strong>
-  <br><br>
-  NASA succeeds in putting the first of two Gravity Recovery and Interior Laboratory satellites in orbit around the Moon.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/ARPANET"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2020</sub>
+  <sub>02 · 1993</sub>
   <br><br>
-  <strong>COVID-19 vaccine</strong>
+  <strong>Dissolution of Czechoslovakia</strong>
   <br><br>
-  The World Health Organization issues its first emergency use validation for a COVID-19 vaccine.
+  Dissolution of Czechoslovakia: Czechoslovakia is divided into the Czech Republic and Slovak Republic.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/COVID-19_vaccine"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 1998</sub>
+  <br><br>
+  <strong>Juan Maldacena</strong>
+  <br><br>
+  Argentinian physicist Juan Maldacena publishes a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/Juan_Maldacena"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
