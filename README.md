@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>30 DECEMBER</sub>
+  <sub>31 DECEMBER</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1954</sub>
+  <sub>01 · 1956</sub>
   <br><br>
-  <strong>National Bureau of Investigation (Finland)</strong>
+  <strong>TVR (TV network)</strong>
   <br><br>
-  The Finnish National Bureau of Investigation is established to consolidate criminal investigation and intelligence into a single agency.
+  The Romanian Television network begins its first broadcast in Bucharest.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1902</sub>
-  <br><br>
-  <strong>Discovery Expedition</strong>
-  <br><br>
-  The Discovery Expedition under Robert Falcon Scott attains a Farthest South at 82°17′S in Antarctica.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Discovery_Expedition"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/TVR_(TV_network)"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 2009</sub>
+  <sub>02 · 2011</sub>
   <br><br>
-  <strong>Lanzhou–Zhengzhou–Changsha pipeline</strong>
+  <strong>NASA</strong>
   <br><br>
-  A segment of the Lanzhou–Zhengzhou–Changsha pipeline ruptures in Shaanxi, China, and approximately 150,000 L (40,000 US gal) of diesel oil flows down the Wei River before finally reaching the Yellow River.
+  NASA succeeds in putting the first of two Gravity Recovery and Interior Laboratory satellites in orbit around the Moon.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Lanzhou%E2%80%93Zhengzhou%E2%80%93Changsha_pipeline"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/NASA"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2020</sub>
+  <br><br>
+  <strong>COVID-19 vaccine</strong>
+  <br><br>
+  The World Health Organization issues its first emergency use validation for a COVID-19 vaccine.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/COVID-19_vaccine"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
