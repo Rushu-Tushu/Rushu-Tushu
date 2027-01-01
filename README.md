@@ -27,46 +27,46 @@ I mainly work around development and backend systems, while constantly picking u
 <p align="center">
   <i>Three moments worth remembering.</i>
   <br>
-  <sub>01 JANUARY</sub>
+  <sub>02 JANUARY</sub>
 </p>
 
 <br>
 
 
 <p align="center">
-  <sub>01 · 1983</sub>
+  <sub>01 · 1959</sub>
   <br><br>
-  <strong>ARPANET</strong>
+  <strong>Luna 1</strong>
   <br><br>
-  The ARPANET officially changes to using TCP/IP, the Internet Protocol, effectively creating the Internet.
+  Luna 1, the first spacecraft to reach the vicinity of the Moon and to orbit the Sun, is launched by the Soviet Union.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/ARPANET"><sub>Read more ↗</sub></a>
-</p>
-<br>
-<hr>
-<br>
-
-<p align="center">
-  <sub>02 · 1993</sub>
-  <br><br>
-  <strong>Dissolution of Czechoslovakia</strong>
-  <br><br>
-  Dissolution of Czechoslovakia: Czechoslovakia is divided into the Czech Republic and Slovak Republic.
-  <br><br>
-  <a href="https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Luna_1"><sub>Read more ↗</sub></a>
 </p>
 <br>
 <hr>
 <br>
 
 <p align="center">
-  <sub>03 · 1998</sub>
+  <sub>02 · 1955</sub>
   <br><br>
-  <strong>Juan Maldacena</strong>
+  <strong>Panama</strong>
   <br><br>
-  Argentinian physicist Juan Maldacena publishes a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.
+  Following the assassination of the Panamanian president José Antonio Remón Cantera, his deputy, José Ramón Guizado, takes power, but is quickly deposed after his involvement in Cantera's death is discovered.
   <br><br>
-  <a href="https://en.wikipedia.org/wiki/Juan_Maldacena"><sub>Read more ↗</sub></a>
+  <a href="https://en.wikipedia.org/wiki/Panama"><sub>Read more ↗</sub></a>
+</p>
+<br>
+<hr>
+<br>
+
+<p align="center">
+  <sub>03 · 2022</sub>
+  <br><br>
+  <strong>2022 Kazakh unrest</strong>
+  <br><br>
+  Massive nationwide protests and unrest break out in Kazakhstan over the sudden increase of liquefied petroleum gas prices, leading to 238 people dead and thousands injured by January 11.
+  <br><br>
+  <a href="https://en.wikipedia.org/wiki/2022_Kazakh_unrest"><sub>Read more ↗</sub></a>
 </p>
 
 <br>
